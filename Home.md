@@ -12,7 +12,7 @@
 - [[Guideline for Pull Requests | Guideline for Pull Requests]] 
 - [[Guideline for Branch Creation | Guideline for Branch Creation]] 
 - [[Guide line for the Front End | Guide line for the Front End]]
-- [[Guide line for the the Server | Guide line for the the Server]]
+- [[Guide line for the Server | Guide line for the Server]]
 - [[Color codes | Color codes]]
 
 # Sharing Learning
