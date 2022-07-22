@@ -16,7 +16,7 @@
 - [[Color codes | Color codes]]
 
 # Help development
-- [[help android studio | help android stuido]]
+- [[help android studio | help android studio]]
 
 # Sharing Learning
 - [[AWSのサービスについて | aws service]]
