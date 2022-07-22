@@ -11,8 +11,8 @@
 # Guidelines for Team Development
 - [[Guideline for Pull Requests | Guideline for Pull Requests]] 
 - [[Guideline for Branch Creation | Guideline for Branch Creation]] 
-- [[Guide line for the Front End | Guide line for the Front End]]
-- [[Guide line for the Server | Guide line for the Server]]
+- [[Guideline for the Front End | Guide line for the Front End]]
+- [[Guideline for the Server | Guide line for the Server]]
 - [[Color codes | Color codes]]
 
 # Sharing Learning
