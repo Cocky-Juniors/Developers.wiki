@@ -41,7 +41,7 @@ id+datatypeでプライマリキーのような役割
 |{user_id}|applicationTask||{task_id[1], task_id[2], ... , task_id[n]}|
 |{user_id}|progressionTask||{task_id[1], task_id[2], ... , task_id[n]}|
 |{user_id}|completionTask||{task_id[1], task_id[2], ... , task_id[n]}|
-|{community_id}|communityName||{com_name}|
+|{community_id}|communityName|{com_name}||
 
 ### tasks_data
 |id|datatype|datavalue|communityName|
