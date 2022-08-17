@@ -30,8 +30,8 @@ id+datatypeでプライマリキーのような役割
 * communityName
 
 |id|datatype|datavalue|communityName|
-|PK|SK|GSI1-PK|GSI2-PK|
 |--|--|--|--|
+|PK|SK|GSI1-PK|GSI2-PK|
 |{user_id}|mailAddress|{user_mail}||
 |{user_id}|password|{user_pass}||
 |{user_id}|userName|{user_name}||
@@ -41,8 +41,8 @@ id+datatypeでプライマリキーのような役割
 
 ### tasks_data
 |id|datatype|datavalue|communityName|
-|PK|SK|GSI1-PK|GSI2-PK|
 |--|--|--|--|
+|PK|SK|GSI1-PK|GSI2-PK|
 |{task_id}||||
 |{task_id}||||
 |{task_id}||||
