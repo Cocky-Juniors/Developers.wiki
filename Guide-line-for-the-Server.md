@@ -30,3 +30,13 @@ id+datatypeでプライマリキーのような役割
 * communityName
 
 ### tasks_data
+|id|datatype|datavalue|communityName|
+|--|--|--|--|
+|PK|SK|GSI1-PK|GSI2-PK|
+|--|--|--|--|
+|{user_id}|mailAddress|{user_mail}||
+|{user_id}|password|{user_pass}||
+|{user_id}|userName|{user_name}||
+|{user_id}|hostFlag|{hostflag}||
+|{user_id}|communityId|{com_id}||
+|{community_id}|communityInfo||{com_name}|
