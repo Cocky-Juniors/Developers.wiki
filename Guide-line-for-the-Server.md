@@ -36,6 +36,7 @@ id+datatypeでプライマリキーのような役割
 |{user_id}|password|{user_pass}||
 |{user_id}|userName|{user_name}||
 |{user_id}|hostFlag|{hostflag}||
+|{user_id}|userImage|{user_img}||
 |{user_id}|communityId|{com_id}||
 |{community_id}|communityInfo||{com_name}|
 
