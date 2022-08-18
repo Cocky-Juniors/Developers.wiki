@@ -79,3 +79,4 @@ id+datatypeでプライマリキーのような役割
 |{task_id}|labelId||[{labelId[1]}, {labelId[2]}, ..., {labelId[n]}]|
 |{label_id}|labelName|{label_name}||
 |{label_id}|labelColor|{label_color}||
+|{label_id}|communityId|{com_id}||
