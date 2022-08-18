@@ -62,7 +62,7 @@ id+datatypeでプライマリキーのような役割
 |{user_id}|userName|{user_name}||
 |{user_id}|hostFlag|{hostflag}||
 |{user_id}|userImage|{user_img}||
-|{user_id}|communityId|{com_id}||
+|{user_id}|communityId|{user_com_id}|{com_id[1], com_id[2], ..., com_id[n]}|
 |{user_id}|applicationTask||{task_id[1], task_id[2], ... , task_id[n]}|
 |{user_id}|progressionTask||{task_id[1], task_id[2], ... , task_id[n]}|
 |{user_id}|completionTask||{task_id[1], task_id[2], ... , task_id[n]}|
