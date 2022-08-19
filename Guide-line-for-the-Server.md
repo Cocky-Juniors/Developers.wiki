@@ -29,30 +29,6 @@ id+datatypeでプライマリキーのような役割
 * communityId
 * communityName
 
-|id|datatype|datavalue|datavalues|
-|--|--|--|--|
-|PK|SK|GSI1-PK||
-|{user_id}|mailAddress|{user_mail}||
-|{user_id}|password|{user_pass}||
-|{user_id}|userName|{user_name}||
-|{user_id}|hostFlag|{hostflag}||
-|{user_id}|userImage|{user_img}||
-|{user_id}|communityId|{com_id}||
-|{user_id}|applicationTask||{task_id[1], task_id[2], ... , task_id[n]}|
-|{user_id}|progressionTask||{task_id[1], task_id[2], ... , task_id[n]}|
-|{user_id}|completionTask||{task_id[1], task_id[2], ... , task_id[n]}|
-|{community_id}|communityName|{com_name}||
-
-### tasks_data
-|id|datatype|datavalue|communityName|
-|--|--|--|--|
-|PK|SK|GSI1-PK|GSI2-PK|
-|{task_id}||||
-|{task_id}||||
-|{task_id}||||
-|{task_id}||||
-|{task_id}||||
-
 ### taskhub
 |id|datatype|datavalue|datavalues|
 |--|--|--|--|
@@ -79,4 +55,4 @@ id+datatypeでプライマリキーのような役割
 |{task_id}|labelId||[{labelId[1]}, {labelId[2]}, ..., {labelId[n]}]|
 |{label_id}|labelName|{label_name}||
 |{label_id}|labelColor|{label_color}||
-|{label_id}|communityId|{com_id}||
+|{label_id}|communityId|{community_id}||
