@@ -156,18 +156,40 @@ code: 251
 - mailAddress
 - password
 ### output
-- userId: String
-- userName: String
-- password: String
-- mailAddress: String
-- hostFlag: bool(False)
-- communityId: String List
-- communityName: String List
-- userImage: String
-- point: int
-- applicationTask: String List
-- progressionTask: String List
-- completionTask: String List
+- Task:
+  - taskId
+  - taskName
+  - taskDetail
+  - taskLimit
+  - taskPoint
+  - taskState
+  - specifyUserId
+  - specifyUserImage
+  - specifyUserName
+  - issueUserId
+  - issueUserImage
+  - issueUserName
+  - acceptUserId
+  - acceptUserImage
+  - acceptUserName
+  - parentTaskId
+  - labelName
+- TaskLabel:
+  - labelName
+  - labelColor
+- User:
+  - userId
+  - userName
+  - password
+  - mailAddress
+  - hostFlag
+  - communityId
+  - communityName
+  - userImage
+  - point
+  - applicationTask
+  - progressionTask
+  - completionTask
 ### exception
 コミュニティIDが存在しない場合
 code: 461
