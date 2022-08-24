@@ -219,3 +219,14 @@ body: error: communityIdが存在しません
 code: 461
 body: False
 
+## getallusers
+### about
+コミュニティのメンバーを返すAPI
+### input
+- communityID
+### output
+- userdata
+  - useId
+  - userName
+- communityId
+### exception
