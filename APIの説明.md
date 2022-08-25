@@ -225,8 +225,8 @@ body: False
 ### input
 - communityID
 ### output
-- userData
-  - UseId
+- UserData
+  - userId
   - userName
 - communityId
 ### exception
