@@ -64,8 +64,28 @@ POSTメソッドです
 - parentTaskId
 - labelName
 ### output
-Task:
-TaskLabel:
+- Task:
+  - taskId
+  - communityId
+  - taskName
+  - taskDetail
+  - taskLimit
+  - taskPoint
+  - taskState
+  - specifyUserId
+  - specifyUserImage
+  - specifyUserName
+  - issueUserId
+  - issueUserImage
+  - issueUserName
+  - acceptUserId
+  - acceptUserImage
+  - acceptUserName
+  - parentTaskId
+  - labelName
+- TaskLabel:
+  - labelName
+  - labelColor
 ### exception
 
 
@@ -229,53 +249,6 @@ body: {"userId": "","userName": "","password": "","mailAddress": "","userImage":
 既に存在するラベルを作成した場合
 code: 461
 body: message: 既に存在するラベル名です
-
-## createtask
-### about
-新しいタスクを登録する
-### input
-- taskName
-- taskDetail
-- taskPoint
-- taskLimit
-- taskState
-- specifyUserId
-- specifyUserImage
-- specifyUserName
-- issueUserId
-- issueUserImage
-- issueUserName
-- accceptUserId
-- accceptUserImage
-- accceptUserName
-- communityId
-- parentTaskId
-- labelName
-### output
-- Task:
-  - taskId
-  - communityId
-  - taskName
-  - taskDetail
-  - taskLimit
-  - taskPoint
-  - taskState
-  - specifyUserId
-  - specifyUserImage
-  - specifyUserName
-  - issueUserId
-  - issueUserImage
-  - issueUserName
-  - acceptUserId
-  - acceptUserImage
-  - acceptUserName
-  - parentTaskId
-  - labelName
-- TaskLabel:
-  - labelName
-  - labelColor
-
-### exception
 
 
 ## getalllabels
