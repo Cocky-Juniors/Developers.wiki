@@ -62,7 +62,7 @@ POSTメソッドです
 - issueUserId
 - communityId
 - parentTaskId
-- labelNames
+- labelName
 ### output
 Task:
 TaskLabel:
