@@ -51,7 +51,8 @@ body: message: 既に存在するラベル名です
 
 ## createtask
 ### about
-新しいタスクを登録する
+新しいタスクを登録する  
+POSTメソッドです
 ### input
 - taskName
 - taskDetail
@@ -59,7 +60,6 @@ body: message: 既に存在するラベル名です
 - taskLimit
 - specifyUserId
 - issueUserId
-- accceptUserId
 - communityId
 - parentTaskId
 - labelNames
