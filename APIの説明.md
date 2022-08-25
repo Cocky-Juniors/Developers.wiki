@@ -57,7 +57,6 @@ body: message: 既に存在するラベル名です
 - taskDetail
 - taskPoint
 - taskLimit
-- taskState
 - specifyUserId
 - issueUserId
 - accceptUserId
@@ -65,7 +64,8 @@ body: message: 既に存在するラベル名です
 - parentTaskId
 - labelNames
 ### output
-- bool(True)
+Task:
+TaskLabel:
 ### exception
 
 
