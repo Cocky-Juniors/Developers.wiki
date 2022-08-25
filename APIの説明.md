@@ -225,7 +225,7 @@ body: False
 ### input
 - communityID
 ### output
-- userdata
+- userData
   - useId
   - userName
 - communityId
