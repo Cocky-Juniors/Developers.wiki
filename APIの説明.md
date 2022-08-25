@@ -65,7 +65,9 @@ body: message: 既に存在するラベル名です
 - parentTaskId
 - labelNames
 ### output
-- bool(True)
+- Task
+
+
 ### exception
 
 
@@ -89,6 +91,7 @@ body: message: ラベルが存在しません
 - communityId
 ### output
 - taskId
+- communityId
 - taskName
 - taskDetail
 - taskLimit
@@ -118,6 +121,7 @@ body: message: Taskが存在しません
 ### output
 - Task:
   - taskId
+  - communityId
   - taskName
   - taskDetail
   - taskLimit
