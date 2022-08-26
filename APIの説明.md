@@ -453,3 +453,17 @@ body: error: communityIdが存在しません
 データベースにメールアドレスが登録されていない場合
 code: 461
 body: False
+
+## taskfinished
+### about
+task完了時の処理
+### input
+- taskId
+### output
+- 
+
+## taskaccepted
+### about
+taskが受諾された際の処理
+### input
+- taskId
