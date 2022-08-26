@@ -223,3 +223,11 @@ taskが拒否された際の処理
 - taskId
 ### output
 - bool
+
+## gettask
+### about
+taskの情報を返す
+### input
+taskId, communityId
+### output
+Task
